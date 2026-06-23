@@ -1,0 +1,45 @@
+.container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.card {
+  width: 164px;
+  height: 186px;
+  border-radius: 12px;
+  background-color: #22252f;
+}
+.up {
+  height: 107px;
+  width: 156px;
+  padding-top: 4px;
+  padding-left: 4px;
+  border-radius: 8px;
+}
+.title {
+  text-align: center;
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto,
+    sans-serif;
+}
+.down {
+  width: 16px;
+  height: 16px;
+  justify-content: center;
+  align-items: center;
+}
+.bonus.text {
+  width: 17px;
+  height: 10px;
+  font-size: 14px;
+  color: #8993a7;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto,
+    sans-serif;
+  line-height: 19px;
+  justify-content: center;
+  align-items: center;
+}
